@@ -13,7 +13,7 @@
     "@career-workbench/domain": "*",
     "@career-workbench/shared": "*",
     "docx": "^9.7.2",
-    "mammoth": "^1.12.1",
+    "mammoth": "^1.12.3",
     "pdfjs-dist": "^6.2.108",
     "react": "19.2.8",
     "react-dom": "19.2.8",
